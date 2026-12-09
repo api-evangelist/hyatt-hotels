@@ -72,14 +72,19 @@ Hyatt Hotels Corporation (NYSE: H) is a Chicago-headquartered global hospitality
 
 Everything profiled for Hyatt Hotels is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/hyatt-hotels/](https://apis.io/providers/hyatt-hotels/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Hyatt Hotels Bug Bounty API](https://apis.io/apis/hyatt-hotels/hyatt-hotels-bug-bounty-api/) — Hyatt's public bug bounty program is documented on HackerOne, but no public developer API is exposed.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Hyatt Hotels Authentication](https://apis.io/security/hyatt-hotels/hyatt-hotels-authentication/)
 - [Hyatt Hotels Domain Security](https://apis.io/security/hyatt-hotels/hyatt-hotels-domain-security/)
 - [Hyatt Hotels Vulnerability Disclosure](https://apis.io/security/hyatt-hotels/hyatt-hotels-vulnerability-disclosure/)
 
@@ -100,23 +105,25 @@ Published request limits.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.hyatt.com/)
+- [Documentation](https://docs.hackerone.com/)
+- [Getting started](https://docs.hackerone.com/en/articles/8509950-response-program-setup)
 - [Security](https://hackerone.com/hyatt)
 - [GitHub](https://github.com/hyatt)
 
 ## API Evangelist rating
 
-**Kin Score 6.1** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 6.4** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 49.1 |
+| Discoverability | 50.0 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 13.2 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 0.0 |
 | Access clarity | 0.0 |
 
-**Agent readiness 5.4** — agent-aware
+**Agent readiness 5.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -139,6 +146,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
 
