@@ -80,6 +80,12 @@ Everything profiled for Hyatt Hotels is published on APIs.io rather than in this
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Hyatt Hotels Webhooks](https://apis.io/asyncapis/hyatt-hotels/hyatt-hotels-webhooks/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
